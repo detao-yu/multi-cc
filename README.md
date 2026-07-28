@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon-source.svg" alt="multi-cc" width="128" height="128">
+</p>
+
 # multi-cc
 
 同时运行多个 Claude Code 实例，每个实例独立使用不同的 API Provider。
